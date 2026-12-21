@@ -4,6 +4,7 @@ import Event from "./models/EventModel.js";
 import EventDate from "./models/DateModel.js";
 
 const PORT = process.env.PORT || 4000;
+const BIND_HOST = process.env.BIND_HOST || undefined;
 let server;
 let stopping = false;
 
@@ -37,7 +38,7 @@ async function start() {
     await mongoose.connect(process.env.DATABASE_CONNECTION_STRING);
     await Promise.all([Event.createIndexes(), EventDate.createIndexes()]);
     if (stopping) return;
-    server = app.listen(PORT, () =>
+    server = app.listen(PORT, BIND_HOST, () =>
       console.log(`Database connected; server listening on port ${PORT}`),
     );
     server.once("error", (error) => {
