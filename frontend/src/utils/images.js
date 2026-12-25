@@ -1,44 +1,23 @@
-export const bannerImage =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_9002-2.webp";
-export const mobileBanner =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7664.webp";
+export const bannerImage = "/images/WFV_9002-2.webp";
+export const mobileBanner = "/images/WFV_7664.webp";
 
-export const image6 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7668.webp";
-export const main_hall_image =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7767.webp";
-export const main_hall_image_inner =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7784.webp";
-export const main_hall_1 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7767.webp";
-export const main_hall_2 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7754.webp";
-export const main_hall_3 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7797-1.webp";
-export const mini_hall_1 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7822.webp";
-export const mini_hall_2 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7824.webp";
-export const mini_hall_3 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7829.webp";
-export const mini_hall_image =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7824.webp";
-export const mini_hall_image_inner =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/WFV_7824.webp";
-export const dining1 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/dining.webp";
-export const parking1 =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/carparking.webp";
+export const image6 = "/images/WFV_7668.webp";
+export const main_hall_image = "/images/WFV_7767.webp";
+export const main_hall_image_inner = "/images/WFV_7784.webp";
+export const main_hall_1 = "/images/WFV_7767.webp";
+export const main_hall_2 = "/images/WFV_7754.webp";
+export const main_hall_3 = "/images/WFV_7797-1.webp";
+export const mini_hall_1 = "/images/WFV_7822.webp";
+export const mini_hall_2 = "/images/WFV_7824.webp";
+export const mini_hall_3 = "/images/WFV_7829.webp";
+export const mini_hall_image = "/images/WFV_7824.webp";
+export const mini_hall_image_inner = "/images/WFV_7824.webp";
 
-export const kitchen =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/kitchen.webp";
-export const suitroom =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/suit_room.webp";
-export const wheelchair =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/wheelchair.webp";
-export const powerbackup =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/powerbackup.webp";
-export const avsupport =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/avsupport.webp";
-export const wifi =
-  "https://n4ieesdxmk0wetyt.public.blob.vercel-storage.com/wifi.webp";
+export const dining1 = "/images/dining.webp";
+export const parking1 = "/images/parking.webp";
+export const kitchen = "/images/kitchen.webp";
+export const suitroom = "/images/suitroom.webp";
+export const wheelchair = "/images/wheelchair.webp";
+export const powerbackup = "/images/powerbackup.webp";
+export const avsupport = "/images/avsupport.webp";
+export const wifi = "/images/wifi.webp";

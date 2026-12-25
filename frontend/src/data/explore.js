@@ -218,7 +218,7 @@ const explore = [
     category: "facility",
     hasDetails: true,
     about: { title: "1000+ Car", icon: CarSimple, order: 5 },
-    inner_image: null,
+    inner_image: parking1,
     images: { image1: null, image2: null, image3: null },
     main_description:
       "Gardenia offers extensive car parking with capacity for over 1,000 cars, helping accommodate guests arriving for large celebrations and gatherings. The parking area is designed to support smooth guest movement and make arrival and departure more convenient.",
@@ -247,7 +247,7 @@ const explore = [
     category: "facility",
     hasDetails: true,
     about: { title: "AC Suits Rooms", icon: Armchair, order: 3 },
-    inner_image: null,
+    inner_image: suitroom,
     images: { image1: null, image2: null, image3: null },
     main_description:
       "Gardenia’s air-conditioned suite room offers a comfortable retreat away from the main celebration. It provides a dedicated setting for relaxing, preparing for special occasions and taking a quiet break during the event.",
