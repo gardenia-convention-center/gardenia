@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Image } from "phosphor-react";
 import { Link, useParams } from "react-router-dom";
 import explore from "../data/explore";
+import ExploreMoreCard from "../components/ExploreMoreCard.jsx";
 import TermsBanner from "../components/TermsBanner.jsx";
 
 const DetailImage = ({ src, alt, className, banner = false }) => {
@@ -61,6 +62,9 @@ const ExploreDetails = () => {
   } = facility;
   const name = detailsName || cardName;
   const gallery = [images?.image1, images?.image2, images?.image3];
+  const moreItems = explore.filter(
+    (item) => item.hasDetails && item.slug !== slug,
+  );
   return (
     <main className="min-h-screen pt-[4.8rem] sm:pt-[5.5rem] lg:pt-[7.5rem] w-[90%] xl:w-[85%] mx-auto space-y-8">
       <div className="space-y-4 md:space-y-8">
@@ -80,7 +84,8 @@ const ExploreDetails = () => {
           src={inner_image}
           alt={name}
           banner
-          className="w-full h-[17rem] sm:h-[20rem] md:h-[28rem] mx-auto"
+          className="w-full h-[17rem] sm:h-[20rem] md:h-[28rem]
+lg:h-[32rem] xl:h-[36rem] 2xl:h-[40rem] mx-auto"
         />
       </div>
       <div className="my-[3rem] flex flex-col md:flex-row justify-between space-y-4">
@@ -124,6 +129,16 @@ const ExploreDetails = () => {
           ))}
         </div>
       </div>
+      <section className="my-[3rem] flex flex-col md:flex-row md:items-start justify-between space-y-4">
+        <div className="md:w-2/12 text-[1.1rem] xl:text-[1.4rem] text-[#0f592e] font-semibold font-marriweather uppercase">
+          Explore More
+        </div>
+        <div className="w-full md:w-9/12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 gap-y-8 lg:gap-6">
+          {moreItems.map((item) => (
+            <ExploreMoreCard key={item.slug} data={item} />
+          ))}
+        </div>
+      </section>
       <TermsBanner />
     </main>
   );

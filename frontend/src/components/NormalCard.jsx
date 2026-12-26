@@ -16,9 +16,9 @@ const NormalCard = ({ data }) => {
         className="xl:text-end text-[#0f592e] space-y-0 mt-2 sm:space-y-0 lg:space-y-1"
         style={{ fontFamily: "Inter Tight, serif" }}
       >
-        <p className="text-[.95rem] sm:text-[1rem] lg:text-[1rem]  font-medium xl:uppercase xl:font-semibold ">
+        <div className="text-[.95rem] sm:text-[1rem] lg:text-[1rem]  font-medium xl:uppercase xl:font-semibold ">
           {data.highlight}
-        </p>
+        </div>
         <p className="text-[.95rem] sm:text-[1rem] lg:text-[1.1rem] xl:text-[1.1rem] leading-[1rem] xl:leading-[1.3rem]">
           {data.short_description}
         </p>
